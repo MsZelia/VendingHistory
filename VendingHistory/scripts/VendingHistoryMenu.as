@@ -23,7 +23,7 @@ package
       
       public static var DEBUG:Boolean = false;
       
-      public static const MOD_VERSION:String = "1.0.14";
+      public static const MOD_VERSION:String = "1.0.16";
       
       public static const VENDING_SORT_DATE:uint = 0;
       
